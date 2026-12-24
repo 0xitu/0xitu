@@ -1,16 +1,48 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**0xitu/0xitu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<pre>
+   _     _
+  (o\---/o)
+   ( . . )   ┌─────────────────────────────────┐
+  _(  -  )_  │  <b>0xitu</b> // <i>ositu_daemon</i>           │
+ /         \ │  SIGNAL: ████████████░░░ ACTIVE │
+/  \_____/  \└─────────────────────────────────┘
+</pre>
 
-Here are some ideas to get you started:
+<kbd> &nbsp;<b>UID:</b> 0x00&nbsp; </kbd>&nbsp;&nbsp;
+<kbd> &nbsp;<b>NODE:</b> ositu&nbsp; </kbd>&nbsp;&nbsp;
+<kbd> &nbsp;<b>MODE:</b> silent&nbsp; </kbd>&nbsp;&nbsp;
+<kbd> &nbsp;<b>ACCESS:</b> root&nbsp; </kbd>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/><br/>
+
+<table>
+  <tr>
+    <td>
+      <pre>
+<b>$ ./ositu --status</b>
+[*] establishing encrypted session...
+[*] masking tracks............. [OK]
+[*] kernel ready............... [OK]
+
+> <i>No noise. Just signal.</i>
+      </pre>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><kbd> &nbsp;<b>cat /etc/motd</b>&nbsp; </kbd></summary>
+  <br/>
+  <pre>
+  01101111 01110011 01101001 01110100 01110101
+  ────────────────────────────────────────────
+  If you found this node, keep scrolling.
+  </pre>
+</details>
+
+<br/>
+
+<sub><code>[ ████████████████████ ]  END OF TRANSMISSION</code></sub>
+
+</div>
