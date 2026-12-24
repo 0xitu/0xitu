@@ -4,13 +4,13 @@
    _     _
   (o\---/o)
    ( . . )   ┌─────────────────────────────────┐
-  _(  -  )_  │  <b>0xitu</b> // <i>ositu_daemon</i>           │
+  _(  -  )_  │  <b>0xitu</b> // <i>0xitu_daemon</i>           │
  /         \ │  SIGNAL: ████████████░░░ ACTIVE │
 /  \_____/  \└─────────────────────────────────┘
 </pre>
 
 <kbd> &nbsp;<b>UID:</b> 0x00&nbsp; </kbd>&nbsp;&nbsp;
-<kbd> &nbsp;<b>NODE:</b> ositu&nbsp; </kbd>&nbsp;&nbsp;
+<kbd> &nbsp;<b>NODE:</b> 0xitu&nbsp; </kbd>&nbsp;&nbsp;
 <kbd> &nbsp;<b>MODE:</b> silent&nbsp; </kbd>&nbsp;&nbsp;
 <kbd> &nbsp;<b>ACCESS:</b> root&nbsp; </kbd>
 
@@ -20,7 +20,7 @@
   <tr>
     <td>
       <pre>
-<b>$ ./ositu --status</b>
+<b>$ ./0xitu --status</b>
 [*] establishing encrypted session...
 [*] masking tracks............. [OK]
 [*] kernel ready............... [OK]
@@ -35,7 +35,7 @@
   <summary><kbd> &nbsp;<b>cat /etc/motd</b>&nbsp; </kbd></summary>
   <br/>
   <pre>
-  01101111 01110011 01101001 01110100 01110101
+  00110000 01111000 01101001 01110100 01110101
   ────────────────────────────────────────────
   If you found this node, keep scrolling.
   </pre>
